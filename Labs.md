@@ -3,8 +3,8 @@
  // Prathyaksha_Lab_1
 
  # include <iostream>
- using namespace std;
-
+ using namespace std;`
+`
  int main()
  {
 	int N1, N2;
