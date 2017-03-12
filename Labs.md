@@ -1,9 +1,11 @@
-`// CSCI114 _Lab 1
- //
- // Prathyaksha_Lab_1
+    `
+    // CSCI114 _Lab 1
+    //
+    // Prathyaksha_Lab_1
 
- # include <iostream>
- using namespace std;`
+    # include <iostream>
+    using namespace std;
+`
 `
  int main()
  {
