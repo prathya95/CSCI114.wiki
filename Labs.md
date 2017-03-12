@@ -1,13 +1,12 @@
-`
-// CSCI114 _Lab 1
-//
-// Prathyaksha_Lab_1
+`// CSCI114 _Lab 1
+ //
+ // Prathyaksha_Lab_1
 
-# include <iostream>
-using namespace std;
+ # include <iostream>
+ using namespace std;
 
-int main()
-{
+ int main()
+ {
 	int N1, N2;
 	int ADD1, ADD2, ADD3, ADD4;
 	int SUB1, SUB2, SUB3, SUB4;
