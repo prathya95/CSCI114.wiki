@@ -10,8 +10,11 @@
        `int main()
        {
 	    int N1, N2;
+
 	    int ADD1, ADD2, ADD3, ADD4;
+
 	    int SUB1, SUB2, SUB3, SUB4;
+
 	    int MUL1, MUL2, MUL3, MUL4;
 	    int PER1, PER2, PER3, PER4;
 	    float DIV1, DIV2, DIV3, DIV4;
