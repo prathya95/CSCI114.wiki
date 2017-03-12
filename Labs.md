@@ -10,7 +10,6 @@
        `int main()
        {
 	    int N1, N2;
-
 	    int ADD1, ADD2, ADD3, ADD4;
 
 	    int SUB1, SUB2, SUB3, SUB4;
